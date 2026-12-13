@@ -1,0 +1,11 @@
+# source data (re-fetch with src/download_data.py)
+data/raw/*.csv
+# derived data (rebuild with src/build_dataset.py)
+data/processed/*.csv
+data/processed/*.json
+# python
+__pycache__/
+*.pyc
+.venv/
+# os
+.DS_Store
